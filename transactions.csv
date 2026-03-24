@@ -1,0 +1,61 @@
+transaction_id,date,type,amount_kes,category,counterparty,status
+TXN001,2024-01-03,send_money,2500,Food & Groceries,Naivas Supermarket,completed
+TXN002,2024-01-05,paybill,1200,Utilities,Kenya Power,completed
+TXN003,2024-01-07,send_money,500,Transport,Bolt Kenya,completed
+TXN004,2024-01-09,receive_money,45000,Salary,Employer,completed
+TXN005,2024-01-10,withdraw,5000,Cash Withdrawal,KCB Agent,completed
+TXN006,2024-01-12,send_money,3200,Food & Groceries,Carrefour,completed
+TXN007,2024-01-14,paybill,800,Internet,Safaricom Home,completed
+TXN008,2024-01-15,send_money,1500,Healthcare,Aga Khan Pharmacy,completed
+TXN009,2024-01-17,send_money,700,Transport,Uber Kenya,completed
+TXN010,2024-01-19,paybill,2000,Rent,Landlord Agency,completed
+TXN011,2024-01-20,send_money,4500,Food & Groceries,Quickmart,completed
+TXN012,2024-01-22,receive_money,3000,Freelance,Client Payment,completed
+TXN013,2024-01-24,send_money,250,Transport,Bolt Kenya,completed
+TXN014,2024-01-26,paybill,15000,Rent,Landlord Agency,completed
+TXN015,2024-01-28,send_money,600,Entertainment,Netflix,completed
+TXN016,2024-02-01,send_money,2800,Food & Groceries,Naivas Supermarket,completed
+TXN017,2024-02-03,paybill,1200,Utilities,Kenya Power,completed
+TXN018,2024-02-05,send_money,450,Transport,Bolt Kenya,completed
+TXN019,2024-02-07,receive_money,45000,Salary,Employer,completed
+TXN020,2024-02-09,withdraw,6000,Cash Withdrawal,Equity Agent,completed
+TXN021,2024-02-11,send_money,3500,Food & Groceries,Carrefour,completed
+TXN022,2024-02-13,paybill,800,Internet,Safaricom Home,completed
+TXN023,2024-02-14,send_money,2000,Healthcare,Nairobi Hospital,completed
+TXN024,2024-02-16,send_money,900,Transport,Uber Kenya,completed
+TXN025,2024-02-18,paybill,15000,Rent,Landlord Agency,completed
+TXN026,2024-02-20,send_money,5200,Food & Groceries,Quickmart,completed
+TXN027,2024-02-22,receive_money,5000,Freelance,Client Payment,completed
+TXN028,2024-02-24,send_money,300,Transport,Bolt Kenya,completed
+TXN029,2024-02-26,send_money,750,Entertainment,Showmax,completed
+TXN030,2024-02-28,send_money,1800,Savings,M-Shwari,completed
+TXN031,2024-03-01,send_money,3100,Food & Groceries,Naivas Supermarket,completed
+TXN032,2024-03-03,paybill,1400,Utilities,Kenya Power,completed
+TXN033,2024-03-05,send_money,600,Transport,Bolt Kenya,completed
+TXN034,2024-03-07,receive_money,45000,Salary,Employer,completed
+TXN035,2024-03-09,withdraw,4000,Cash Withdrawal,KCB Agent,completed
+TXN036,2024-03-11,send_money,2900,Food & Groceries,Carrefour,completed
+TXN037,2024-03-13,paybill,800,Internet,Safaricom Home,completed
+TXN038,2024-03-15,send_money,500,Healthcare,Aga Khan Pharmacy,completed
+TXN039,2024-03-17,send_money,1100,Transport,Uber Kenya,completed
+TXN040,2024-03-19,paybill,15000,Rent,Landlord Agency,completed
+TXN041,2024-03-21,send_money,6800,Food & Groceries,Quickmart,completed
+TXN042,2024-03-23,receive_money,2500,Freelance,Client Payment,completed
+TXN043,2024-03-25,send_money,350,Transport,Bolt Kenya,completed
+TXN044,2024-03-27,send_money,600,Entertainment,Netflix,completed
+TXN045,2024-03-29,send_money,2500,Savings,M-Shwari,completed
+TXN046,2024-04-01,send_money,99500,Food & Groceries,Unknown Vendor,completed
+TXN047,2024-04-02,paybill,1200,Utilities,Kenya Power,completed
+TXN048,2024-04-04,send_money,500,Transport,Bolt Kenya,completed
+TXN049,2024-04-06,receive_money,45000,Salary,Employer,completed
+TXN050,2024-04-08,withdraw,7000,Cash Withdrawal,Equity Agent,completed
+TXN051,2024-04-10,send_money,3300,Food & Groceries,Naivas Supermarket,completed
+TXN052,2024-04-12,paybill,800,Internet,Safaricom Home,completed
+TXN053,2024-04-14,send_money,1200,Healthcare,Nairobi Hospital,completed
+TXN054,2024-04-16,send_money,850,Transport,Uber Kenya,completed
+TXN055,2024-04-18,paybill,15000,Rent,Landlord Agency,completed
+TXN056,2024-04-20,send_money,4100,Food & Groceries,Carrefour,completed
+TXN057,2024-04-22,receive_money,7500,Freelance,Client Payment,completed
+TXN058,2024-04-24,send_money,400,Transport,Bolt Kenya,completed
+TXN059,2024-04-26,send_money,900,Entertainment,Showmax,completed
+TXN060,2024-04-28,send_money,3000,Savings,M-Shwari,completed
